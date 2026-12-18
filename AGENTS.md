@@ -2,6 +2,10 @@
 
 Instructions for coding agents in this repository. Claude Code reads this file when the project has no `CLAUDE.md`, and Codex reads it natively. If you add a `CLAUDE.md`, put the line `@AGENTS.md` in it so this file still loads.
 
+## Rules
+
+- When you state a fact about AskOne, say which file it came from.
+
 ## What this repository is
 
 The source code of AskOne, a live Q&A product, as a snapshot taken for a course. Beyond the overview in *The product* below, there is no product documentation on purpose: how the product behaves is whatever the code says. When you answer a question about behaviour:
