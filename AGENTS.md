@@ -4,7 +4,7 @@ Instructions for coding agents in this repository. Claude Code reads this file w
 
 ## What this repository is
 
-The source code of AskOne, a live Q&A product, as a snapshot taken for a course. Beyond the overview in *The product* below, there is no product documentation on purpose: how the product behaves is whatever the code says. When you answer a question about behaviour:
+The source code of AskOne, a live Q&A product, as a snapshot taken for a course. Beyond the overview in *The product* below, product documentation is being written into `docs/` from the code (start at `docs/README.md`); where a doc and the code disagree, the code wins. When you answer a question about behaviour:
 
 - Say which file (and line, where it helps) you read it from.
 - Say plainly when something is inferred rather than read, or when you didn't find it.
@@ -95,18 +95,25 @@ The Zoom, Meet, Slides and ChatGPT surfaces create anonymous rooms: Free limits,
 
 ## Documentation
 
-Detailed documentation belongs in `docs/`, one file per topic, each linked from this table. **Only `docs/contracts/` is in this snapshot** (the invoice service's API contract). The other files below do not exist yet: writing them from the code is part of the course. When you write one, put it at its path here, and don't cite a file from this table as a source until it exists.
+Detailed documentation belongs in `docs/`, one file per topic, each linked from this table. Start at [`docs/README.md`](docs/README.md): it indexes every page, has a "find a fact fast" table and lists open questions. The files marked *not yet written* don't exist: writing them from the code is part of the course. When you write one, put it at its path here, and don't cite a file from this table as a source until it exists. Every fact in these docs names its source file and line; keep that when you change them.
 
 | File | What it covers |
 |---|---|
-| `docs/architecture.md` | How the parts fit: request paths, the credentials and what each may do, realtime updates, rate limits |
-| `docs/permissions.md` | Roles, permissions, and where each is checked |
-| `docs/flows.md` | Journeys with side effects: opening, closing and keeping a room, surveys, email |
-| `docs/api.md` | The REST API and both MCP servers: every tool, its scope and its errors |
-| `docs/integrations.md` | Clerk, Supabase, Netlify, Zoom, Google, OpenAI and OpenRouter: what is configured where |
-| `docs/variables.md` | Every environment variable: what it does and who sets it |
-| `docs/TESTS.md` | What the tests cover and which command runs which suite |
-| `docs/BACKLOG.md` | Deferred work, each item with the reason it waits |
+| `docs/README.md` | Index of the docs, a fact finder, and open questions |
+| `docs/value-proposition.md` | Segments, jobs to be done, features, what's unique, and gaps |
+| `docs/flows.md` | Five user journeys, step by step, with their screens and side effects |
+| `docs/surfaces.md` | Every way into AskOne and who uses it; when to use Claude, ChatGPT or the REST API |
+| `docs/architecture.md` | Components, request paths, live updates, data flows and the data model |
+| `docs/architecture-simple.md` | The same system in plain words, with Mermaid diagrams |
+| `docs/user-insights.md` | Five user-behavior insights from the course's simulated Clarity data |
+| `docs/artifact/` | The interactive claude.ai version of these docs, and how to refresh it |
+| `docs/contracts/` | The invoice service's API contract |
+| `docs/permissions.md` | *Not yet written.* Roles, permissions, and where each is checked |
+| `docs/api.md` | *Not yet written.* The REST API and both MCP servers: every tool, its scope and its errors |
+| `docs/integrations.md` | *Not yet written.* Clerk, Supabase, Netlify, Zoom, Google, OpenAI and OpenRouter: what is configured where |
+| `docs/variables.md` | *Not yet written.* Every environment variable: what it does and who sets it |
+| `docs/TESTS.md` | *Not yet written.* What the tests cover and which command runs which suite |
+| `docs/BACKLOG.md` | *Not yet written.* Deferred work, each item with the reason it waits |
 
 ## How the code is built
 
