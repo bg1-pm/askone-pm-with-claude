@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AskOne customer problems</title>
+<meta name="claude:search" content="A ranked list of customer problems for AskOne, a live Q&A product, built from simulated interviews, emails and support tickets. Shows a priority bar chart, a recommended top five, scores for impact, confidence and ease, quotes linked to their source files, a competitor table and a value curve. Like an opportunity backlog or ICE prioritization report.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121016);--panel:light-dark(#f6f2fa,#1a1722);--ink:light-dark(#17141d,#f1eef6);--mute:light-dark(#5d566c,#a49eb6);--line:light-dark(#ddd6e6,#3a3447);--amber:#ffb338;--at:light-dark(#8a5300,#ffb338);--dim:light-dark(#fff1d6,#33291a);--off:light-dark(#b9b0c8,#5a5269);--c0:light-dark(#d98200,#ffb338);--c1:light-dark(#3b5bdb,#8aa4ff);--c2:light-dark(#b0307a,#f08cc4);--c3:light-dark(#0b7a75,#58c9c2);--c4:light-dark(#6b6478,#a49eb6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+section,.hero{padding:clamp(28px,4vw,56px) max(5vw,16px)}.w{max-width:1160px;margin:auto}.alt,.hero{background:var(--panel)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.06;font-weight:800;margin:0 0 14px;max-width:20ch;text-wrap:balance}h2{font-size:clamp(25px,3vw,33px);line-height:1.12;font-weight:800;margin:0 0 10px;text-wrap:balance}h3{font-size:20px;line-height:1.25;margin:0}
+p{margin:0 0 12px;max-width:72ch}a{color:var(--at)}a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:2px}small,.fine{font-size:14px;color:var(--mute)}
+nav{display:flex;gap:20px;overflow-x:auto;padding:6px 0}nav a{flex:none;font-weight:600;padding:10px 0}
+.bars{margin-top:22px}.bar{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr) 34px 100px;gap:12px;align-items:center;padding:4px 0;color:inherit;text-decoration:none;font-size:15px}.bar:hover .bl{text-decoration:underline}.bt i{display:block;height:17px;border-radius:0 4px 4px 0;background:var(--off)}.bar.top i{background:var(--amber)}.bar.top .bl{font-weight:800}.bar b{text-align:end}
+.top5{padding:0;list-style:none;counter-reset:n;margin:18px 0}.top5 li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.2fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}.top5 li::before{content:counter(n);font-size:30px;line-height:1;font-weight:800;color:var(--at)}.top5 a{font-weight:800;color:var(--ink)}
+.prob{border-top:1px solid var(--line);padding:26px 0}.prob header{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;margin-bottom:12px}.rk{font-size:28px;line-height:1;font-weight:800;color:var(--mute)}.top .rk{color:var(--at)}.per{color:var(--mute);margin:4px 0 0}.ice{text-align:end}.ice b{display:block;font-size:30px;line-height:1;font-weight:800}
+.next{background:var(--dim);padding:10px 14px;border-radius:8px}
+.sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,2fr);gap:12px;margin:14px 0}.sc dt{font-size:14px;color:var(--mute)}.sc dd{margin:0}.sc b{font-size:21px}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600;padding:11px 0;min-height:44px}.qs{list-style:none;padding:0;margin:0 0 14px;columns:2 340px;column-gap:32px}.qs li{break-inside:avoid;margin-bottom:14px}.qs q{display:block}.qs span,.oth span{font-size:14px;color:var(--mute)}.how{padding-left:20px;margin:0 0 14px}.how li{margin-bottom:7px;max-width:85ch}
+.ev,.ju{font-style:normal;font-size:13px;font-weight:600;padding:1px 7px;border-radius:99px}.ev{background:light-dark(#d9f2ea,#17392f)}.ju{background:var(--dim)}
+.scroll{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:start;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td small{display:block;font-size:13px}.num td:not(.name),.num th:not(:first-child){text-align:end;font-variant-numeric:tabular-nums}.num .t5{background:var(--dim)}.wide{min-width:940px}.mid{min-width:720px}
+svg{display:block;width:100%;min-width:760px}svg text{font-size:14px;fill:var(--mute)}.gr{stroke:var(--line)}.leg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}.leg i{display:inline-block;width:20px;height:5px;border-radius:3px;margin-inline-end:7px;vertical-align:middle}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:20px 44px}.two li,.oth li{margin-bottom:9px}ul{padding-left:20px}
+input{font:inherit;font-size:16px;width:min(100%,380px);min-height:44px;padding:8px 12px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);color:var(--ink)}
+@media(max-width:700px){.bar{grid-template-columns:minmax(0,1fr) 34px 96px;gap:2px 10px;padding:6px 0}.bl{grid-column:1/-1}.top5 li{grid-template-columns:36px minmax(0,1fr)}.top5 span{grid-column:2}.sc{grid-template-columns:repeat(3,minmax(0,1fr))}.sc div:last-child{grid-column:1/-1}.prob header{grid-template-columns:32px minmax(0,1fr) auto;gap:10px}.scroll .name{position:sticky;inset-inline-start:0;background:var(--bg);max-width:38vw}.alt .scroll .name{background:var(--panel)}table{font-size:14px}}
+</style></head><body>
+<div class="hero"><div class="w"><h1>{{headline}}</h1>
+{{lede}}
+{{small_print}}
+<nav aria-label="Sections"><a href="#top5">Top 5</a><a href="#problems">All {{problem_count}} problems</a><a href="#changes">What changed</a><a href="#business">Business impact</a><a href="#method">How it was scored</a><a href="#limits">Cautions</a><a href="#sources">Sources</a></nav>
+<div class="bars">{{bars}}</div><p class="fine">Priority score, out of a possible 125. Amber marks the recommended five.</p></div></div>
+<section id="top5"><div class="w"><h2>Work on these five first</h2>{{firmness}}<ol class="top5">{{top5}}</ol>
+{{watch}}</div></section>
+<section class="alt" id="problems"><div class="w"><h2>All {{problem_count}} problems</h2><p>Open a problem’s quotes to see who said it. Every name links to the original file in the course’s Drive folder.</p>{{cards}}</div></section>
+<section id="changes"><div class="w"><h2>What changed</h2>{{changes}}</div></section>
+<section id="business"><div class="w"><h2>Business impact: {{curve_headline}}</h2>
+<p>This uses the competitor-analysis and value-curve skills from <a href="https://github.com/phuryn/product-engineering">phuryn/product-engineering</a>. The curve covers one segment: {{segment}} All scores are 0 to 100, higher is better for the customer.</p>
+<div class="leg">{{legend}}</div><div class="scroll">{{curve}}</div>
+<div class="two"><div><h3>What the curve says</h3>{{reading}}</div>
+<div><h3>Least certain, so test first</h3>{{uncertain}}</div></div>
+<details><summary>Value curve scores and their sources</summary><div class="scroll"><table class="wide">{{curve_table}}</table></div></details>
+<h3 style="margin-top:24px">Competitors and substitutes</h3><div class="scroll"><table class="wide"><tr><th class="name">Alternative</th><th>Position</th><th>Price</th><th>Strength here</th><th>Gap here</th></tr>{{competitors}}</table></div>
+{{price_note}}</div></section>
+<section class="alt" id="method"><div class="w"><h2>How it was scored</h2><div class="two"><ul>
+<li><b>Customers</b> <i class="ev">evidence</i> Unique people, not mentions. Someone who writes twice counts once.</li>
+<li><b>Importance, 0 to 1</b> <i class="ju">judgment</i> 1 = lost customers, safety or people shut out. 0.8 = the session’s purpose fails. 0.6 = repeated manual work or doubt. 0.4 = annoyance. 0.2 = nice to have.</li>
+<li><b>Satisfaction gain, 0 to 1</b> <i class="ju">judgment</i> How far today’s workarounds fall short.</li>
+<li><b>Business impact, 0 to 5</b> <i class="ju">judgment</i> Revenue at stake in the evidence (0 to 2), whether Premium customers feel it (0 to 1), room to differentiate (0 to 2).</li></ul><ul>
+<li><b>Impact, 0 to 5:</b> customers × importance × gain, scaled so the largest is 5, plus business impact, then halved.</li>
+<li><b>Confidence, 0 to 5</b> <i class="ev">evidence</i> One point per check: 5 or more customers; 10 or more customers; seen in 3 or more channels; 3 or more describe a workaround or consequence; cause clear, and customers don’t disagree.</li>
+<li><b>Ease, 0 to 5</b> <i class="ju">judgment</i> A first look at the code, not an engineering estimate.</li>
+<li><b>Top-five chance:</b> we moved every judged score, and confidence, up or down one step at random 10,000 times and counted how often each problem stayed in the top five.</li></ul></div>
+<div class="scroll"><table class="num mid"><tr><th class="name">Problem</th><th>Customers</th><th>Customer value</th><th>Business</th><th>Impact</th><th>Confidence</th><th>Ease</th><th>Score</th><th>Top-five chance</th></tr>{{score_table}}</table></div></div></section>
+<section id="limits"><div class="w"><h2>Read these before deciding</h2>{{cautions}}
+<details><summary>{{unmatched_count}} messages that didn’t fit a shared problem</summary><ul class="oth">{{unmatched}}</ul></details></div></section>
+<section class="alt" id="sources"><div class="w"><h2>All {{source_count}} sources</h2><p>The last column gives the rank of each problem a source supports. {{quote_count}} quotes, copied word for word from these files.</p>
+<label for="q">Filter by name, role, plan or ID</label><br><input id="q" type="search" autocomplete="off"><div class="scroll"><table class="mid" id="st"><thead><tr><th>Source</th><th class="name">Person</th><th>Role</th><th>Plan</th><th>Problems</th></tr></thead><tbody>{{source_rows}}</tbody></table></div><p class="fine" id="cnt" aria-live="polite">{{source_count}} sources shown</p></div></section>
+<script>{const q=document.getElementById('q'),r=[...document.querySelectorAll('#st tbody tr')],c=document.getElementById('cnt');const go=()=>{const v=q.value.trim().toLowerCase();let n=0;for(const t of r){t.hidden=v&&!t.textContent.toLowerCase().includes(v);n+=!t.hidden}c.textContent=n+' sources shown'};q.addEventListener('input',go);
+const open=()=>{const a=document.getElementById(location.hash.slice(1));if(a&&a.matches('.prob'))a.querySelectorAll('details')[1].open=true};addEventListener('hashchange',open);open()}</script></body></html>

@@ -110,7 +110,8 @@ Detailed documentation belongs in `docs/`, one file per topic, each linked from 
 | `docs/architecture.md` | Components, request paths, live updates, data flows and the data model |
 | `docs/architecture-simple.md` | The same system in plain words, with Mermaid diagrams |
 | `docs/user-insights.md` | Five user-behavior insights from the course's simulated Clarity data |
-| `docs/artifact/` | The interactive claude.ai version of these docs, and how to refresh it |
+| `docs/research/` | Customer problems, their quotes and sources, scores, and how the ranking changes over time |
+| `docs/artifact/` | The interactive claude.ai versions of these docs, and how to refresh them |
 | `docs/contracts/` | The invoice service's API contract |
 | `docs/permissions.md` | *Not yet written.* Roles, permissions, and where each is checked |
 | `docs/api.md` | *Not yet written.* The REST API and both MCP servers: every tool, its scope and its errors |
