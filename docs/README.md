@@ -14,7 +14,8 @@ There is also an interactive version of these pages as a claude.ai artifact. [ar
 | [architecture.md](architecture.md) | Technical system design: components, data flows, data model | `src/lib/db.ts`, `src/lib/authz.ts`, `supabase/migrations/` |
 | [architecture-simple.md](architecture-simple.md) | The same system in plain words, with Mermaid diagrams | same as above |
 | [user-insights.md](user-insights.md) | Five insights about user behavior (simulated Clarity data) | Clarity MCP simulator, linked to code |
-| [artifact/README.md](artifact/README.md) | How to refresh the interactive claude.ai version | `artifact/product-guide.html` |
+| [research/README.md](research/README.md) | Ranked customer problems, traced to what people said, and how they change | interviews, emails and tickets (simulated course data) |
+| [artifact/README.md](artifact/README.md) | How to refresh the interactive claude.ai versions | `artifact/product-guide.html`, `artifact/customer-problems.html` |
 
 ## Find a fact fast
 
@@ -33,12 +34,13 @@ There is also an interactive version of these pages as a claude.ai artifact. [ar
 | Are closed team rooms deleted? | Meant to be after 30 days; no job does it yet | [flows.md#journey-5-closing-a-room](flows.md#journey-5-closing-a-room) |
 | What emails does AskOne send? | One: the close email to the host | [surfaces.md#all-surfaces](surfaces.md#all-surfaces) |
 | How many visitors are the audience? | 45% of page views (simulated data) | [user-insights.md](user-insights.md) |
+| What problem hurts customers most? | Moderators lose the questions they must answer (simulated data) | [research/history.md](research/history.md) |
 
 ## Open questions and gaps
 
 Things the repository can't answer. Each needs another source: customers, the team, askone.org itself or market research.
 
-- How AskOne compares with its competitors, and what is truly unique. See [value-proposition.md#gaps](value-proposition.md#gaps).
+- What is truly unique about AskOne. [research/business-impact.md](research/business-impact.md) makes a first comparison with competitors from their public pages; several scores there are assumptions.
 - Persona detail, market size and segment priority.
 - Prices (they live in Clerk).
 - Real usage data. The only analytics here are simulated; see [user-insights.md](user-insights.md).
